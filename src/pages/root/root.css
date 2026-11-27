@@ -92,7 +92,7 @@ body {
 }
 
 * {
-  font-family: Afacad;
+  font-family: "ResumeRoboto", Arial, sans-serif;
   margin: 0;
 }
 
@@ -106,4 +106,24 @@ body {
 
 .RobotoRegular{
   font-family: 'RobotoRegular';
+}
+
+/* Real weights for the resume text: 400 body, 500 medium, 700 bold */
+@font-face {
+  font-family: "ResumeRoboto";
+  src: url("../../assets/Roboto/Roboto-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "ResumeRoboto";
+  src: url("../../assets/Roboto/Roboto-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "ResumeRoboto";
+  src: url("../../assets/Roboto/Roboto-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
 }
